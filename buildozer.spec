@@ -1,3 +1,4 @@
+
 [app]
 title = Дневник Pro
 package.name = diarypro
@@ -12,8 +13,9 @@ fullscreen = 0
 # Android
 android.permissions =
 android.api = 35
-android.minapi = 23
+android.minapi = 24
 android.ndk = 27c
+android.ndk_api = 24
 android.archs = arm64-v8a
 android.allow_backup = True
 android.enable_androidx = True
